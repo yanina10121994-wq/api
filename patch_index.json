@@ -3,7 +3,7 @@
     {
       "crc_xxhashct": 2623930430,
       "filesize": 22248309,
-      "link": "files",
+      "link": "https://api.kraninshop.ru/files",
       "path": "audio/audiostream/streams.bpc",
       "rule_file": "base"
     },
