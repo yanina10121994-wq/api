@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "online": "0",
+    "maxonline": "1000",
+    "color": "00FF00",
+    "x2": "true",
+    "key": "1424",
+    "name": "KRANIN RP | SERVER 1",
+    "firstname": "KRANIN",
+    "secondname": "",
+    "url": "",
+    "ip": "80.242.59.112",
+    "port": "2049"
+  }
+]
