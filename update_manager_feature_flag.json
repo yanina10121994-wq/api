@@ -1,24 +1,24 @@
 {
   "type_download_resources": {
     "_comment": "hash_json or patch_index_json",
-    "rustore": "hash_json",
-    "google_play": "hash_json",
-    "site": "hash_json",
-    "ios": "hash_json"
+    "rustore": "patch_index_json",
+    "google_play": "patch_index_json",
+    "site": "patch_index_json",
+    "ios": "patch_index_json"
   },
   "type_download_resources_2": {
     "_comment": "hash_json or patch_index_json",
-    "rustore": "hash_json",
-    "google_play": "hash_json",
-    "site": "hash_json",
-    "ios": "hash_json"
+    "rustore": "patch_index_json",
+    "google_play": "patch_index_json",
+    "site": "patch_index_json",
+    "ios": "patch_index_json"
   },
   "type_download_resources_3": {
     "_comment": "hash_json or patch_index_json",
-    "rustore": "hash_json",
-    "google_play": "hash_json",
-    "site": "hash_json",
-    "ios": "hash_json"
+    "rustore": "patch_index_json",
+    "google_play": "patch_index_json",
+    "site": "patch_index_json",
+    "ios": "patch_index_json"
   },
   "candidate_versions": {
     "rustore": 0,
