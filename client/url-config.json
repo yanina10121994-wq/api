@@ -1,11 +1,14 @@
 {
-  "api": "https://raw.githubusercontent.com/yanina10121994-wq/api/main/client/",
-  "api1": "https://raw.githubusercontent.com/yanina10121994-wq/api/main/client/",
-  "api2": "https://raw.githubusercontent.com/yanina10121994-wq/api/main/client/",
-  "api3": "https://raw.githubusercontent.com/yanina10121994-wq/api/main/client/",
-  "cdn": "https://api.kraninshop.ru/files/",
-  "url": "https://raw.githubusercontent.com/yanina10121994-wq/api/main/client/",
+  "api": "https://yanina10121994-wq.github.io/api/client/",
+  "api1": "https://yanina10121994-wq.github.io/api/client/",
+  "api2": "https://yanina10121994-wq.github.io/api/client/",
+  "api3": "https://yanina10121994-wq.github.io/api/client/",
+  "cdn": "https://api.kraninshop.ru/",
+  "primaryCDN": "https://api.kraninshop.ru/",
+  "backupCDN": "https://api.kraninshop.ru/",
+  "backup_cdn": "https://api.kraninshop.ru/",
+  "url": "https://yanina10121994-wq.github.io/api/client/",
   "urls": [
-    "https://raw.githubusercontent.com/yanina10121994-wq/api/main/client/"
+    "https://yanina10121994-wq.github.io/api/client/"
   ]
 }
